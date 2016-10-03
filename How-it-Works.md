@@ -9,3 +9,7 @@ The MusicPlayer class uses AudioContextManager to ensure that the number of Audi
 This structure allows us to deal with volume changes, BPM changes, notes which are less than one beat and polyphonic music easily.
 
 The entire song is placed into several strings, making it easier to input. One string would be very cluttered, so each instrument is given different strings. The melody and bass can be separated into different strings.
+
+The strings store what we call as frames, as they are very similar to animation frames. Frames are points in time which at least one new note is pressed or one is released. Each frame stores the new notes, the notes which would be released, and the notes which are sustained.
+
+Songs exist independently of what is playing them, but need their help. MusicPlayer is thus used as a song iterator. More than one song might be playing at a time, but each MusicPlayer should play only one song. It is safe to run multiple MusicPlayers at a time.
