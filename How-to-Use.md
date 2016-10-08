@@ -42,8 +42,8 @@ new PlayableMusic({ // construct object
         notes: "240(/-[d3,y1,j2,y1,d1,|h3,a+1,d+2,s+1,a+1,|j3,a+1,s+2,d+2,|a+2,h2,h4,|]f3,g1,h2,g1,f1,|d3,f1,d2,s1,a1,|j-3,a1,s2,d2,|a2,h-2,h-4,)"
     }]
 })
-##Basic Syntax
 ```
+##Basic Syntax
 A single note is written as follows:
 ```
 [note][octave][length]
