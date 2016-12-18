@@ -61,6 +61,7 @@ It is safe to insert random characters between notes, which are not:
 * , for note groups
 * 0123456789 for numbers
 * *# (volume)
+
 I recommend | as a barline (syntactic sugar only, no effect).
 
 Any character can be used for a rest, but I recommend "&".
@@ -68,7 +69,7 @@ Any character can be used for a rest, but I recommend "&".
 
 `g++4&2,a++4` means play first note for 4 ticks at time 0, then play second note for 4 ticks at time 2.
 
-As you see, the last thing before the comma tells the interpreter how long to wait until the next frame of music.
+As you see, the last thing before the comma tells the interpreter how long to wait until the next frame of music. This allows for polyphonic music to be easily written.
 
 ##Modifiers
 Brackets allow for octave modifiers and time modifiers /[]. Modifiers occur between the / and [ characters. The notes which are modified are within the square brackets: []. Modifiers can be nested.
