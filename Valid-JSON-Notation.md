@@ -10,41 +10,43 @@ This article tries to explain the grammar of the notation used.
     instruments: [{ // An array of objects. All the instruments would be played concurrently.
         type: String, // A string, or "custom"
         wave: PeriodicWave, // Use audioContext.createPeriodicWave(real, imag) to get a wave 
-        notes: String // described below as notes
+        notes: String // described in the grammar below as notes
     }]
 }
 ```
 
 * notes:
- * integer(sections)notes
- * "" (empty string)
+    * number(sections)notes
+    * "" (empty string)
+* number
+    * integer.digits
 * integer:
- * (1 to 9)digits
+    * (1 to 9)digits
 * digits:
- * (0 to 9)digits
- * "" (empty string)
+    * (0 to 9)digits
+    * "" (empty string)
 * sections:
- * section sections
- * "" (empty string)
+    * section sections
+    * "" (empty string)
 * section:
- * /modifier[section]
- * chords
+    * /modifier[section]
+    * chords
 * modifier:
- * octave integer
+    * octave integer
 * octave:
- * +octave
- * -octave
- * "" (empty string)
+    * +octave
+    * -octave
+    * "" (empty string)
 * chords:
- * chord,chords
- * "" (empty string)
+    * chord,chords
+    * "" (empty string)
 * chord:
- * note chord
- * note
+    * note chord
+    * note
 * note:
- * pitch integer
+    * pitch integer
 * pitch:
- * character octave
- * &
+    * character octave
+    * &
 * character:
- * Any key of noteMapping.
+    * Any character specified in noteMapping.
