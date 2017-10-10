@@ -24,15 +24,17 @@ This article tries to explain the grammar of the notation used.
     * (1 to 9)digits
 * digits:
     * (0 to 9)digits
-    * "" (empty string)
+    * ""
 * sections:
     * section sections
-    * "" (empty string)
+    * ""
 * section:
     * /modifier[section]
     * chords
 * modifier:
-    * octave integer
+    * octave modifier
+    * integer modifier
+    * ""
 * octave:
     * +octave
     * -octave
