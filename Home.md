@@ -1,7 +1,5 @@
 # HTML Audio
 
-Welcome to the ka-html-audio wiki!
-
 ## What does this do?
 This allows an alternative representation for audio intended for AudioContext to play, while trying to add a few more features.
 
